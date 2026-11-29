@@ -4,11 +4,22 @@ Data professional working across the whole data path: **business intelligence, d
 
 I hold an MBA in Data Science & Analytics (USP/Esalq), so statistics and machine learning are part of the toolbox, not the main job.
 
-**Tools:** SQL · Python · PySpark · Databricks · Unity Catalog · Power BI · Metabase · Git
+- SQL
+- Python
+- PySpark
+- Databricks
+- Unity Catalog
+- Power BI
+- Metabase
+- Git
+{: .tools}
 
 ---
 
-## Featured project: Governed Lakehouse on Databricks
+Featured project
+{: .eyebrow}
+
+## Governed Lakehouse on Databricks
 
 [**View the repository →**](https://github.com/AlvaroMAlves/lakehouse-governado)
 
