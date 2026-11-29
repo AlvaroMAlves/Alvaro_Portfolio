@@ -1,53 +1,40 @@
-<!-- ## Alvaro Martins Alves  -->
-<!-- ## Data Science Portfolio
-Showcasing my expertise in data science, machine learning, and data analysis through diverse projects. Demonstrating skills in predictive modeling, data visualization, and exploratory data analysis. Solving real-world problems using data-driven insights. Stay tuned for updates. -->
+## About me
 
-## [Project 1: Winning Space Race](https://github.com/AlvaroMAlves/Winning-Space-Race)
-### Final project of IBM Data Science Course 
-#### Goal 
-To develop an accurate predictive model for determining space race winners using machine learning techniques.
-#### Summary 
-A data science project focused on predicting space race winners based on historical data. It involves data collection, data preprocessing, feature engineering, model training, and evaluation.
-#### Key features
-* Dataset collection from various sources
-* Exploratory data analysis and visualization
-* Feature engineering and selection
-* Implementation of machine learning algorithms for prediction
-* Model evaluation and performance analysis
+Data professional working across the whole data path: **business intelligence, data engineering and data governance**. Day to day I build dashboards and data models, write SQL, and make sure the numbers people use are documented, trustworthy and protected.
 
-![Payload Mass (kg) vs Launch Site](https://raw.githubusercontent.com/AlvaroMAlves/Alvaro_Portfolio/main/Images/project1_Payload%20Mass%20(kg)%20vs%20Launch%20Site.png)
+I hold an MBA in Data Science & Analytics (USP/Esalq), so statistics and machine learning are part of the toolbox, not the main job.
 
-![Success rate of launch Orbits](https://raw.githubusercontent.com/AlvaroMAlves/Alvaro_Portfolio/main/Images/Success%20rate%20of%20launch%20orbits.png)
+**Tools:** SQL · Python · PySpark · Databricks · Unity Catalog · Power BI · Metabase · Git
 
-## [Project 2: Predictive Maintenance of Machines](https://github.com/AlvaroMAlves/Pred-Maintenance-Machine/blob/main/Predictive_Maintenance_of_Machines.ipynb)
-#### Goal
-The goal of this project is to develop an accurate predictive model for determining machine failure in a process using machine learning techniques.
-#### Summary
-This data science project revolves around the predictive maintenance of machines using a synthetical dataset. The project utilizes machine learning techniques, specifically logistic regression and random forest models, to develop accurate predictions for machine failure. The performance and effectiveness of these models are assessed thorough evaluation and analysis.
-#### Key Features
-* Exploratory data analysis and visualization
-* Feature engineering and selection
-* Implementation of machine learning algorithms for prediction of Machine failures
-* Model evaluation and performance analysis
+---
 
-![Histograms of quantitative Features](https://raw.githubusercontent.com/AlvaroMAlves/Alvaro_Portfolio/main/Images/project2_features_histogram.png)
+## Featured project: Governed Lakehouse on Databricks
 
-![Scatter Plot of Torque vs Rotational Speed](https://raw.githubusercontent.com/AlvaroMAlves/Alvaro_Portfolio/main/Images/project2_scatterplot.png)
+[**View the repository →**](https://github.com/AlvaroMAlves/lakehouse-governado)
 
-## [Project 3: Client Segmentation (Portuguese)](https://github.com/AlvaroMAlves/segment_cliente)
-#### Goal
-The primary objective of this project is to gain a comprehensive understanding of customers through effective client segmentation, enabling the provision of valuable insights for informed marketing strategies and optimized sales performance.
-#### Summary
-Two segmentation methods are used: **RFM analysis** and **K-Means clustering**. By employing these methods, the project aims to gain insights into customer behavior and preferences for effective marketing strategies.
-#### Key Features
-* *Data Collection*: Gathering raw data from the Google Merchandising Store to use as the primary dataset for customer segmentation.
-* *SQL Query*: Constructing a SQL query in SQL Server Management Studio to extract relevant customer data, including converting users, sessions, transaction count, revenue, average revenue per transaction, and last transaction date.
-* *RFV Analysis*: Implementing the RFV (Recency, Frequency, and Monetary Value) method for customer segmentation. Calculating recency, frequency, and monetary value metrics for each customer to identify distinct segments based on their purchasing behavior.
-* *K-Means Clustering*: Utilizing the K-Means clustering algorithm, an unsupervised machine learning technique, to group customers into clusters based on similarities in RFV metrics. This allows for a more detailed understanding of customer segments.
-* *Comparison and Evaluation*: Comparing the results of RFV segmentation and K-Means clustering to assess the effectiveness of each method in identifying customer segments. Evaluating the differences between the two approaches and their implications for marketing and communication strategies.
-* *Insights and Recommendations*: Drawing meaningful insights from the customer segmentation analysis and using these insights to inform marketing strategies. Recommending tailored approaches for engaging with different customer segments based on their RFV profiles and clustering results.
-* *Documentation and Sharing*: Providing comprehensive documentation of the project, including the SQL query, analysis techniques, and results. Sharing the project on GitHub to facilitate collaboration and knowledge sharing within the data science community.
+A Medallion lakehouse (Bronze, Silver, Gold) for a fictional Brazilian fintech, with governance built in from the start rather than added at the end.
 
-![](https://github.com/AlvaroMAlves/Alvaro_Portfolio/blob/main/Images/Clusters.png?raw=true)
+- **Ingestion and quality:** incremental loading with Auto Loader; bad records go to a quarantine table with the rejection reason instead of being silently dropped.
+- **Privacy by design (LGPD):** personal data is classified with tags, and masks are applied *from the tags*, so a newly tagged column is protected automatically. The Gold layer holds no personal data.
+- **Least privilege:** six groups, row-level security by product, and objects owned by groups, not people.
+- **Proof, not trust:** lineage and audit from Unity Catalog system tables feed a governance dashboard: 100% of columns documented, 100% of personal data masked, 0 raw personal columns in Gold.
 
-![](https://github.com/AlvaroMAlves/Alvaro_Portfolio/blob/main/Images/gr%C3%A1fico%203d%20RFV.JPG?raw=true)
+![Governance dashboard](Images/lakehouse_dashboard.png)
+
+---
+
+## Payment Fraud Detection
+
+[**View the repository →**](https://github.com/AlvaroMAlves/payment-fraud-detection-system)
+
+Analysis of 3,199 card transactions to find fraud patterns (velocity attacks, high-value and night-time transactions), followed by an anti-fraud API in FastAPI that combines business rules with a risk score, with automated tests.
+
+---
+
+## Earlier work: data science
+
+Projects from my data science studies (2021–2023):
+
+- [**Client Segmentation**](https://github.com/AlvaroMAlves/segment_cliente) (Portuguese): RFM analysis and K-Means clustering on Google Merchandise Store data, starting from a SQL extraction.
+- [**Predictive Maintenance of Machines**](https://github.com/AlvaroMAlves/Pred-Maintenance-Machine/blob/main/Predictive_Maintenance_of_Machines.ipynb): logistic regression and random forest to predict machine failure.
+- [**Winning Space Race**](https://github.com/AlvaroMAlves/Winning-Space-Race): capstone of the IBM Data Science course; data collection, exploratory analysis and classification models for SpaceX launch success.
