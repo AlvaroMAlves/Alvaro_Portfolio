@@ -2,13 +2,18 @@
 
 Data professional working across the whole data path: **business intelligence, data engineering and data governance**. Day to day I build dashboards and data models, write SQL, and make sure the numbers people use are documented, trustworthy and protected.
 
-I hold an MBA in Data Science & Analytics (USP/Esalq), so statistics and machine learning are part of the toolbox, not the main job.
+I came to data after ten years teaching Mathematics and Physics, and I hold an MBA in Data Science & Analytics (USP/ESALQ). Statistics and machine learning are part of the toolbox, not the main job.
+
+Fully remote from Brazil (UTC-3). English: TOEFL iBT 93.
 
 - SQL
 - Python
 - PySpark
 - Databricks
 - Unity Catalog
+- Azure
+- SQL Server
+- Apache NiFi
 - Power BI
 - Metabase
 - Git
@@ -34,18 +39,68 @@ A Medallion lakehouse (Bronze, Silver, Gold) for a fictional Brazilian fintech, 
 
 ---
 
-## Payment Fraud Detection
+## Experience
+
+### Data & BI Analyst · Manufacturing company
+
+February 2026 – present · Remote
+{: .meta}
+
+- Run the Azure platform that lets business teams build their own internal systems with AI assistance. The teams build; I handle architecture, code review through Pull Requests, pipelines, security and cloud cost.
+- Governance for AI-assisted development: a standard template with security checks, delivery only through reviewed Pull Requests, no direct access to production, data classification and access roles.
+- Migration of legacy systems and spreadsheets into the platform, including one under an ISO audit deadline, with versioned database migrations checked before every write.
+- Replaced a licensed BI tool with an in-house dashboard, rebuilding and documenting the business rules and fixing calculation errors along the way.
+
+### Data Analyst · Inbrasp (Grupo Caio)
+
+October 2024 – February 2026
+{: .meta}
+
+- Invited by my manager at Caio Induscar to be the only data analyst at Inbrasp, a company in the same group, serving every area from the board to production.
+- Built the company's data warehouse on SQL Server, with ETL pipelines in Apache NiFi from the ERP, and the Metabase and Power BI dashboards used by management.
+- Implemented OEE (Overall Equipment Effectiveness) monitoring and a purchase forecasting project.
+- Developed Python and Streamlit apps for HR, Quality, Safety and Production, replacing spreadsheets with systems integrated into the ERP.
+
+### Junior Data Analyst and Intern · Caio Induscar (Grupo Caio)
+
+February 2023 – October 2024
+{: .meta}
+
+- Started as a data analytics intern and was hired as a junior analyst after one year.
+- Dashboards on data from the Datasul and Next systems, ETL pipelines in Apache NiFi, and automation of routine tasks for production, logistics, maintenance and quality teams.
+
+---
+
+## Other projects
+
+### Payment Fraud Detection
 
 [**View the repository →**](https://github.com/AlvaroMAlves/payment-fraud-detection-system)
 
 Analysis of 3,199 card transactions to find fraud patterns (velocity attacks, high-value and night-time transactions), followed by an anti-fraud API in FastAPI that combines business rules with a risk score, with automated tests.
 
----
-
-## Earlier work: data science
+### Earlier work: data science
 
 Projects from my data science studies (2021–2023):
 
 - [**Client Segmentation**](https://github.com/AlvaroMAlves/segment_cliente) (Portuguese): RFM analysis and K-Means clustering on Google Merchandise Store data, starting from a SQL extraction.
 - [**Predictive Maintenance of Machines**](https://github.com/AlvaroMAlves/Pred-Maintenance-Machine/blob/main/Predictive_Maintenance_of_Machines.ipynb): logistic regression and random forest to predict machine failure.
 - [**Winning Space Race**](https://github.com/AlvaroMAlves/Winning-Space-Race): capstone of the IBM Data Science course; data collection, exploratory analysis and classification models for SpaceX launch success.
+
+---
+
+## Education
+
+- **MBA in Data Science & Analytics** · University of São Paulo (USP/ESALQ) · 2022 – 2025
+- **Teaching degree in Mathematics** · University of São Paulo (2007 – 2011), completed at UNIMES (2012)
+
+---
+
+## Teaching and writing
+
+From 2013 to 2023 I taught Mathematics and Physics in schools in Botucatu, São Paulo, after training as a Waldorf teacher. I liked to teach mathematics through its history: complex numbers through the dispute between Tartaglia and Cardano, equations through a two-pan balance.
+
+The idea I took from the classroom: separate what students should *discover* (the relationship, the concept) from what is *invented* and only needs practice (symbols, algorithms). It still guides how I work with data. The formula, the DAX, the SQL can be looked up or generated; understanding the context is the part that stays with us.
+
+- **Book:** [*Redescobrindo e coinventando a matemática*](https://www.amazon.com.br/dp/B0C9XPXS57) (2022, in Portuguese). Lesson sequences on proportionality and on economics and interest for 6th grade, designed so that students discover the concepts before learning the rules.
+- **Article:** [*7 lições que aprendi como professor, úteis no ambiente corporativo*](https://medium.com/@alvaromartinsalves_50832/7-li%C3%A7%C3%B5es-que-aprendi-como-professor-%C3%BAteis-no-ambiente-corporativo-77050ce7e320) (Medium, 2023, in Portuguese). Lessons from the classroom that apply to corporate work.

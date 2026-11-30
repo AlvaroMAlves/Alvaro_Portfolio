@@ -169,6 +169,14 @@ a {
   margin: 0 0 .4rem;
 }
 
+// Date line under a role title, e.g. "February 2026 – present"
+
+.main-content h3 + .meta {
+  margin: -.5rem 0 .9rem;
+  font-size: .9rem;
+  color: $muted;
+}
+
 // Footer
 
 .site-footer {
