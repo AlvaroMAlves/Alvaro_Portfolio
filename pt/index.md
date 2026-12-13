@@ -72,7 +72,7 @@ Fevereiro de 2026 – dezembro de 2026 · Remoto
 
 - Operei a plataforma Azure em que as áreas de negócio constroem seus próprios sistemas internos com apoio de IA. As equipes constroem; eu cuido de arquitetura, revisão de código por Pull Request, pipelines, segurança e custo de nuvem.
 - Governança para desenvolvimento assistido por IA: template padrão com verificações de segurança, entrega só por Pull Request revisado, sem acesso direto à produção, classificação de dados e papéis de acesso.
-- Migração de sistemas legados e planilhas para a plataforma, incluindo um sob prazo de auditoria ISO, com migrações de banco versionadas e conferidas antes de cada gravação.
+- Migração de sistemas legados e planilhas para a plataforma, incluindo um sistema de qualidade com prazo definido, com migrações de banco versionadas e conferidas antes de cada gravação.
 - Substituí uma ferramenta de BI licenciada por um painel próprio, reconstruindo e documentando as regras de negócio e corrigindo erros de cálculo no caminho.
 
 ### Analista de Dados · Inbrasp (Grupo Caio)
@@ -116,7 +116,7 @@ Projetos dos meus estudos de ciência de dados (2021–2023):
 ## Formação
 
 - **MBA em Data Science & Analytics** · Universidade de São Paulo (USP/ESALQ) · 2022 – 2025
-- **Licenciatura em Matemática** · Universidade de São Paulo (2007 – 2011), concluída na UNIMES (2012)
+- **Licenciatura em Matemática** · Universidade de São Paulo (2007 – 2011), concluída na UNIMES (2016)
 
 ---
 

@@ -65,7 +65,7 @@ February 2026 – December 2026 · Remote
 
 - Run the Azure platform that lets business teams build their own internal systems with AI assistance. The teams build; I handle architecture, code review through Pull Requests, pipelines, security and cloud cost.
 - Governance for AI-assisted development: a standard template with security checks, delivery only through reviewed Pull Requests, no direct access to production, data classification and access roles.
-- Migration of legacy systems and spreadsheets into the platform, including one under an ISO audit deadline, with versioned database migrations checked before every write.
+- Migration of legacy systems and spreadsheets into the platform, including a quality-control system with a fixed deadline, with versioned database migrations checked before every write.
 - Replaced a licensed BI tool with an in-house dashboard, rebuilding and documenting the business rules and fixing calculation errors along the way.
 
 ### Data Analyst · Inbrasp (Grupo Caio)
@@ -109,7 +109,7 @@ Projects from my data science studies (2021–2023):
 ## Education
 
 - **MBA in Data Science & Analytics** · University of São Paulo (USP/ESALQ) · 2022 – 2025
-- **Teaching degree in Mathematics** · University of São Paulo (2007 – 2011), completed at UNIMES (2012)
+- **Teaching degree in Mathematics** · University of São Paulo (2007 – 2011), completed at UNIMES (2016)
 
 ---
 
