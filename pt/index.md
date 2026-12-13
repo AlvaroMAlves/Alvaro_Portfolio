@@ -37,7 +37,7 @@ Case de BI em destaque
 
 ## Qualidade da educação por município (Apache Superset)
 
-[**Ler o case →**](../analytics/) · [**Repositório →**](https://github.com/AlvaroMAlves/superset-case)
+[**Ler o case →**](analytics/) · [**Repositório →**](https://github.com/AlvaroMAlves/superset-case)
 
 Um painel com dados públicos do Ideb de 5.571 municípios, com camada semântica de métricas certificadas, uma única regra de segurança por linha (RLS) para todos os gestores estaduais e cache em Redis. Dataset, gráficos, filtros e regras de acesso foram feitos por mim, à mão; o ambiente sobe pronto no GitHub Codespaces.
 

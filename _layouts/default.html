@@ -20,10 +20,11 @@
         <p class="site-tagline">{{ site.description }}</p>
         <ul class="site-links">
           {% if page.lang == 'pt-BR' %}
-          <li><a href="{{ '/' | relative_url }}"><i class="fas fa-language"></i>English</a></li>
+          <li><a href="{{ '/pt/analytics/' | relative_url }}"><i class="fas fa-chart-bar"></i>Cases de dados</a></li>
+          <li><a href="{% if page.url contains 'analytics' %}{{ '/analytics/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}"><i class="fas fa-language"></i>English</a></li>
           {% else %}
           <li><a href="{{ '/analytics/' | relative_url }}"><i class="fas fa-chart-bar"></i>Data cases</a></li>
-          <li><a href="{{ '/pt/' | relative_url }}"><i class="fas fa-language"></i>Português</a></li>
+          <li><a href="{% if page.url contains 'analytics' %}{{ '/pt/analytics/' | relative_url }}{% else %}{{ '/pt/' | relative_url }}{% endif %}"><i class="fas fa-language"></i>Português</a></li>
           {% endif %}
           <li><a href="https://www.linkedin.com/in/alvaromalves/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i>LinkedIn</a></li>
           <li><a href="https://github.com/AlvaroMAlves" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i>GitHub</a></li>
