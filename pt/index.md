@@ -17,6 +17,24 @@ Cheguei a dados depois de dez anos lecionando Matemática e Física, e tenho MBA
 
 [**Baixar meu currículo (PDF) →**](../assets/cv/Alvaro_Martins_Alves_Curriculo_PT.pdf){:target="_blank" rel="noopener"}
 
+<div class="cards">
+  <a class="card" href="analytics/">
+    <span class="card-media"><img src="../Images/superset_dashboard_admin.png" alt="Painel do Ideb no Apache Superset"></span>
+    <span class="card-title">Qualidade da educação por município</span>
+    <span class="card-stack">Superset · PostgreSQL · Python</span>
+  </a>
+  <a class="card" href="#lakehouse">
+    <span class="card-media"><img src="../Images/lakehouse_dashboard.png" alt="Painel de governança do lakehouse"></span>
+    <span class="card-title">Lakehouse governado</span>
+    <span class="card-stack">Databricks · Unity Catalog · PySpark</span>
+  </a>
+  <a class="card" href="#platform">
+    <span class="card-media"><span class="card-text">as áreas constroem<br>a plataforma governa</span></span>
+    <span class="card-title">Plataforma de sistemas internos</span>
+    <span class="card-stack">Azure · FastAPI · Entra ID</span>
+  </a>
+</div>
+
 - SQL
 - Python
 - PySpark
@@ -49,6 +67,7 @@ Projeto em destaque
 {: .eyebrow}
 
 ## Lakehouse governado no Databricks
+{: #lakehouse}
 
 [**Ver o repositório →**](https://github.com/AlvaroMAlves/lakehouse-governado)
 
@@ -67,6 +86,7 @@ Trabalho em destaque
 {: .eyebrow}
 
 ## Uma plataforma de sistemas internos em que as áreas constroem e a TI governa
+{: #platform}
 
 Numa indústria, as áreas de negócio queriam construir seus próprios sistemas internos com apoio de IA. O risco é evidente: sistemas rápidos que ninguém revisa, protege ou consegue manter. Criei uma plataforma em Azure que permitiu dizer "sim" com segurança.
 

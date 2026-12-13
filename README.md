@@ -10,6 +10,24 @@ Fully remote from Brazil (UTC-3). English: TOEFL iBT 93.
 
 [**Download my CV (PDF) →**](assets/cv/Alvaro_Martins_Alves_CV_EN.pdf){:target="_blank" rel="noopener"}
 
+<div class="cards">
+  <a class="card" href="analytics/">
+    <span class="card-media"><img src="Images/superset_dashboard_admin.png" alt="Ideb dashboard in Apache Superset"></span>
+    <span class="card-title">Education quality by municipality</span>
+    <span class="card-stack">Superset · PostgreSQL · Python</span>
+  </a>
+  <a class="card" href="#lakehouse">
+    <span class="card-media"><img src="Images/lakehouse_dashboard.png" alt="Governance dashboard of the lakehouse"></span>
+    <span class="card-title">Governed lakehouse</span>
+    <span class="card-stack">Databricks · Unity Catalog · PySpark</span>
+  </a>
+  <a class="card" href="#platform">
+    <span class="card-media"><span class="card-text">teams build<br>platform governs</span></span>
+    <span class="card-title">Internal systems platform</span>
+    <span class="card-stack">Azure · FastAPI · Entra ID</span>
+  </a>
+</div>
+
 - SQL
 - Python
 - PySpark
@@ -42,6 +60,7 @@ Featured project
 {: .eyebrow}
 
 ## Governed Lakehouse on Databricks
+{: #lakehouse}
 
 [**View the repository →**](https://github.com/AlvaroMAlves/lakehouse-governado)
 
@@ -60,6 +79,7 @@ Featured work
 {: .eyebrow}
 
 ## An internal systems platform where business teams build and IT governs
+{: #platform}
 
 At a manufacturing company, business areas wanted to build their own internal systems with the help of AI. The risk is obvious: fast systems that nobody reviews, secures or can maintain. I created an Azure platform that made it safe to say yes.
 
