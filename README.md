@@ -8,6 +8,8 @@ Fully remote from Brazil (UTC-3). English: TOEFL iBT 93.
 
 **Open to remote data and BI analyst roles in Brazil.**
 
+[**Download my CV (PDF) →**](assets/cv/Alvaro_Martins_Alves_CV_EN.pdf)
+
 - SQL
 - Python
 - PySpark

@@ -15,6 +15,8 @@ Cheguei a dados depois de dez anos lecionando Matemática e Física, e tenho MBA
 
 **Aberto a oportunidades remotas como analista de dados e BI no Brasil.**
 
+[**Baixar meu currículo (PDF) →**](../assets/cv/Alvaro_Martins_Alves_Curriculo_PT.pdf)
+
 - SQL
 - Python
 - PySpark
