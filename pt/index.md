@@ -75,7 +75,7 @@ Numa indústria, as áreas de negócio queriam construir seus próprios sistemas
 - **Acesso sem gargalo:** autorização por uma tabela de acessos mantida pela TI, de modo que incluir um usuário nunca dependia do analista de dados.
 - **Meu papel:** projetei e operei a plataforma, orientei as equipes e aprovei os Pull Requests. As áreas construíram seus sistemas nela. Eu mesmo construí um de ponta a ponta, um painel comercial que substituiu uma ferramenta de BI licenciada, com as regras de negócio reconstruídas, documentadas e corrigidas.
 
-O princípio por trás: as equipes constroem, a plataforma governa, e o custo por sistema continua baixo.
+O princípio por trás: as equipes constroem, e a plataforma governa.
 
 ---
 

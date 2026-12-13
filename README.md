@@ -68,7 +68,7 @@ At a manufacturing company, business areas wanted to build their own internal sy
 - **Access without a bottleneck:** authorization by an access table managed by IT, so adding a user never depended on the data analyst.
 - **My role:** I designed and ran the platform, guided the teams and approved their Pull Requests. The business areas built their systems on it. I built one end to end myself, a sales dashboard that replaced a licensed BI tool, with the business rules rebuilt, documented and corrected.
 
-The principle behind it: the teams build, the platform governs, and the cost stays low per system.
+The principle behind it: the teams build, and the platform governs.
 
 ---
 
