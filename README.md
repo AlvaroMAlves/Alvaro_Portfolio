@@ -79,6 +79,10 @@ February 2023 – October 2024
 
 Analysis of 3,199 card transactions to find fraud patterns (velocity attacks, high-value and night-time transactions), followed by an anti-fraud API in FastAPI that combines business rules with a risk score, with automated tests.
 
+### BI case: Brazilian education quality (Apache Superset)
+
+Dashboard on public Ideb data for 5,571 municipalities, with a semantic layer, row-level security and caching. [**See the case →**](analytics/)
+
 ### Earlier work: data science
 
 Projects from my data science studies (2021–2023):
