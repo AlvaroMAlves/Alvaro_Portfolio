@@ -102,8 +102,11 @@ February 2023 – October 2024
 {: .meta}
 
 - Started as a data analytics intern and was hired as a junior analyst after one year.
-- Dashboards on data from the Datasul and Next systems, ETL pipelines in Apache NiFi, and automation of routine tasks for production, logistics, maintenance and quality teams.
-- Built standard bus-body specifications from chassis types by analyzing the last 6 months of orders, so engineering and Purchasing could buy items as soon as a chassis arrived.
+- ETL pipelines in Apache NiFi and Metabase dashboards on Datasul and Next data, with automation of routine tasks.
+- **Production planning, Logistics and Production:** the pending-stock dashboard, used daily by several areas as if it were a system; cars waiting in the yard and the location of every order. The ERP's reports did not cross-reference each other, so I queried the Progress database tables directly and structured the data in the warehouse.
+- **Marketing:** the area's main dashboard and a market analysis dashboard comparing the company with competitors by segment (urban, intercity, export).
+- **Project office:** supported the proof of innovation spending for the Lei do Bem tax incentive, with an ERP screen to log hours per project.
+- Standard bus-body specifications built from chassis types by analyzing the last 6 months of orders, so engineering and Purchasing could buy items as soon as a chassis arrived.
 
 ---
 

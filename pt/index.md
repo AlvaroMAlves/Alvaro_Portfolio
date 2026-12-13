@@ -109,7 +109,10 @@ Fevereiro de 2023 – outubro de 2024
 {: .meta}
 
 - Comecei como estagiário de analytics e fui efetivado como analista júnior após um ano.
-- Dashboards com dados dos sistemas Datasul e Next, pipelines de ETL em Apache NiFi e automação de rotinas para produção, logística, manutenção e qualidade.
+- Pipelines de ETL em Apache NiFi e dashboards em Metabase com dados dos sistemas Datasul e Next, com automação de rotinas.
+- **PCP, Logística e Produção:** o painel de pendência de estoque, usado diariamente por várias áreas como se fosse um sistema; carros parados no pátio e localização de cada encomenda. Os relatórios do ERP não se cruzavam entre si, então consultei direto as tabelas do banco Progress e estruturei os dados no data warehouse.
+- **Marketing:** o painel principal da área e um dashboard de análise de mercado, comparando a empresa com concorrentes por segmento (urbano, rodoviário e exportação).
+- **Escritório de projetos:** apoio à comprovação de gastos com inovação para a Lei do Bem, com uma tela do ERP para apontar horas por projeto.
 - Modelos padrão de carroceria a partir dos chassis, analisando as encomendas dos últimos 6 meses, para a engenharia e Compras anteciparem a compra de itens assim que o chassi chegava.
 
 ---
