@@ -97,7 +97,7 @@ Outubro de 2024 – fevereiro de 2026
 {: .meta}
 
 - Convidado pelo meu gestor na Caio Induscar para ser o único analista de dados da Inbrasp, empresa do mesmo grupo, atendendo todas as áreas, da diretoria à produção.
-- Construí o data warehouse da empresa em SQL Server, com pipelines de ETL em Apache NiFi a partir do ERP, base dos dashboards em Metabase, Power BI e Superset e dos aplicativos abaixo.
+- Construí o data warehouse da empresa em SQL Server, com pipelines de ETL em Apache NiFi a partir do ERP, base dos dashboards em Metabase e Superset e dos aplicativos abaixo. Avaliei também os dashboards que existiam em Power BI e os migrei para Metabase e Superset.
 - **RH e Segurança:** a empresa não tinha dados de absenteísmo nem de turnover. Criei os painéis (absenteísmo por mês e por dia, turnover, admissões, demissões, perfil da empresa) que passaram a orientar a diretoria e o sistema que apurava um benefício mensal ligado ao absenteísmo. Na segurança, painéis e um app em Streamlit num tablet na fábrica para registrar ocorrências.
 - **Qualidade:** substituí uma planilha central de não conformidades (mais de 100 colunas, linhas duplicadas, várias notas fiscais numa só célula) por um modelo relacional e um app em Streamlit, com análise por empresa, período e custo. Também o controle de validade das certificações de fornecedores, necessário para a ISO.
 - **Produção:** o OEE saía de um relatório do ERP extraído à mão toda semana, que levava horas. Passei a ler direto das tabelas, com atualização de uma a duas vezes por dia, cruzando 3 ou 4 fontes (paradas, defeitos, manutenção e custos). Também o painel diário do PCP, ligado ao ERP em tempo real, e o de manutenção (MTBF e MTTR).

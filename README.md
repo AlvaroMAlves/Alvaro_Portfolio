@@ -90,7 +90,7 @@ October 2024 – February 2026
 {: .meta}
 
 - Invited by my manager at Caio Induscar to be the only data analyst at Inbrasp, a company in the same group, serving every area from the board to production.
-- Built the company's data warehouse on SQL Server, with ETL pipelines in Apache NiFi from the ERP, the base for the Metabase, Power BI and Superset dashboards and the apps below.
+- Built the company's data warehouse on SQL Server, with ETL pipelines in Apache NiFi from the ERP, the base for the Metabase and Superset dashboards and the apps below. I also assessed the existing Power BI dashboards and migrated them to Metabase and Superset.
 - **HR and Safety:** the company had no absenteeism or turnover data. I built the dashboards (absenteeism by month and day, turnover, hires, terminations, company profile) that began to guide management, and the system that calculated a monthly absenteeism-linked benefit. In safety, dashboards and a Streamlit app on a shop-floor tablet to record incidents.
 - **Quality:** replaced a central nonconformity spreadsheet (100+ columns, duplicate rows, several invoices in one cell) with a relational model and a Streamlit app, with analysis by company, period and cost. Also supplier certification tracking, needed for the ISO standard.
 - **Production:** OEE used to come from an ERP report extracted by hand every week, taking hours. I read it directly from the tables, refreshed once or twice a day, combining 3 or 4 sources (stoppages, defects, maintenance and costs). Also the daily production-planning dashboard, live on the ERP, and the maintenance dashboard (MTBF and MTTR).
