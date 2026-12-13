@@ -90,9 +90,11 @@ October 2024 – February 2026
 {: .meta}
 
 - Invited by my manager at Caio Induscar to be the only data analyst at Inbrasp, a company in the same group, serving every area from the board to production.
-- Built the company's data warehouse on SQL Server, with ETL pipelines in Apache NiFi from the ERP, and the Metabase and Power BI dashboards used by management.
-- Implemented OEE (Overall Equipment Effectiveness) monitoring and a purchase forecasting project.
-- Developed Python and Streamlit apps for HR, Quality, Safety and Production, replacing spreadsheets with systems integrated into the ERP.
+- Built the company's data warehouse on SQL Server, with ETL pipelines in Apache NiFi from the ERP, the base for the Metabase, Power BI and Superset dashboards and the apps below.
+- **HR and Safety:** the company had no absenteeism or turnover data. I built the dashboards (absenteeism by month and day, turnover, hires, terminations, company profile) that began to guide management, and the system that calculated a monthly absenteeism-linked benefit. In safety, dashboards and a Streamlit app on a shop-floor tablet to record incidents.
+- **Quality:** replaced a central nonconformity spreadsheet (100+ columns, duplicate rows, several invoices in one cell) with a relational model and a Streamlit app, with analysis by company, period and cost. Also supplier certification tracking, needed for the ISO standard.
+- **Production:** OEE used to come from an ERP report extracted by hand every week, taking hours. I read it directly from the tables, refreshed once or twice a day, combining 3 or 4 sources (stoppages, defects, maintenance and costs). Also the daily production-planning dashboard, live on the ERP, and the maintenance dashboard (MTBF and MTTR).
+- **Management, Purchasing and Controllership:** a monthly board dashboard consolidating every area's indicators, replacing a spreadsheet assembled from managers' inputs; purchasing by item, with and without taxes, and supplier evaluation by OTIF; materials and labor cost data in Apache Superset, with recursive queries to reproduce the ERP's item structure.
 
 ### Junior Data Analyst and Intern · Caio Induscar (Grupo Caio)
 
@@ -101,6 +103,7 @@ February 2023 – October 2024
 
 - Started as a data analytics intern and was hired as a junior analyst after one year.
 - Dashboards on data from the Datasul and Next systems, ETL pipelines in Apache NiFi, and automation of routine tasks for production, logistics, maintenance and quality teams.
+- Built standard bus-body specifications from chassis types by analyzing the last 6 months of orders, so engineering and Purchasing could buy items as soon as a chassis arrived.
 
 ---
 
