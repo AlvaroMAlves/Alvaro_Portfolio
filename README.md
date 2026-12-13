@@ -6,6 +6,8 @@ I came to data after ten years teaching Mathematics and Physics, and I hold an M
 
 Fully remote from Brazil (UTC-3). English: TOEFL iBT 93.
 
+**Open to remote data and BI analyst roles in Brazil.**
+
 - SQL
 - Python
 - PySpark
@@ -18,6 +20,19 @@ Fully remote from Brazil (UTC-3). English: TOEFL iBT 93.
 - Metabase
 - Git
 {: .tools}
+
+---
+
+Featured BI case
+{: .eyebrow}
+
+## Brazilian education quality by municipality (Apache Superset)
+
+[**Read the case →**](analytics/) · [**Repository →**](https://github.com/AlvaroMAlves/superset-case)
+
+A dashboard on public Ideb data for 5,571 municipalities, with a semantic layer of certified metrics, one row-level security rule for all state managers, and Redis caching. I built the dataset, charts, filters and access rules by hand; the environment starts ready in GitHub Codespaces.
+
+![Ideb dashboard in Apache Superset](Images/superset_dashboard_admin.png)
 
 ---
 
@@ -78,10 +93,6 @@ February 2023 – October 2024
 [**View the repository →**](https://github.com/AlvaroMAlves/payment-fraud-detection-system)
 
 Analysis of 3,199 card transactions to find fraud patterns (velocity attacks, high-value and night-time transactions), followed by an anti-fraud API in FastAPI that combines business rules with a risk score, with automated tests.
-
-### BI case: Brazilian education quality (Apache Superset)
-
-Dashboard on public Ideb data for 5,571 municipalities, with a semantic layer, row-level security and caching. [**See the case →**](analytics/)
 
 ### Earlier work: data science
 
