@@ -43,7 +43,7 @@ A Medallion lakehouse (Bronze, Silver, Gold) for a fictional Brazilian fintech, 
 
 ### Data & BI Analyst · Manufacturing company
 
-February 2026 – present · Remote
+February 2026 – December 2026 · Remote
 {: .meta}
 
 - Run the Azure platform that lets business teams build their own internal systems with AI assistance. The teams build; I handle architecture, code review through Pull Requests, pipelines, security and cloud cost.
