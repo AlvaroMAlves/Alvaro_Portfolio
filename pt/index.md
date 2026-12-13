@@ -63,6 +63,22 @@ Um lakehouse em camadas (Bronze, Silver, Gold) para uma fintech brasileira fict�
 
 ---
 
+Trabalho em destaque
+{: .eyebrow}
+
+## Uma plataforma de sistemas internos em que as áreas constroem e a TI governa
+
+Numa indústria, as áreas de negócio queriam construir seus próprios sistemas internos com apoio de IA. O risco é evidente: sistemas rápidos que ninguém revisa, protege ou consegue manter. Criei uma plataforma em Azure que permitiu dizer "sim" com segurança.
+
+- **Um caminho padrão para cada sistema:** template comum (front-end estático, API serverless em Python, Azure SQL), com login corporativo pelo Microsoft Entra ID e verificações de segurança embutidas.
+- **Governança sem travar as equipes:** entrega só por Pull Request revisado e pipelines automáticos, sem acesso direto à produção, classificação de dados, papéis de acesso e migrações de banco versionadas e conferidas antes de cada gravação.
+- **Acesso sem gargalo:** autorização por uma tabela de acessos mantida pela TI, de modo que incluir um usuário nunca dependia do analista de dados.
+- **Meu papel:** projetei e operei a plataforma, orientei as equipes e aprovei os Pull Requests. As áreas construíram seus sistemas nela. Eu mesmo construí um de ponta a ponta, um painel comercial que substituiu uma ferramenta de BI licenciada, com as regras de negócio reconstruídas, documentadas e corrigidas.
+
+O princípio por trás: as equipes constroem, a plataforma governa, e o custo por sistema continua baixo.
+
+---
+
 ## Experiência
 
 ### Analista de Dados e BI · Indústria

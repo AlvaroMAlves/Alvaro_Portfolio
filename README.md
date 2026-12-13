@@ -56,6 +56,22 @@ A Medallion lakehouse (Bronze, Silver, Gold) for a fictional Brazilian fintech, 
 
 ---
 
+Featured work
+{: .eyebrow}
+
+## An internal systems platform where business teams build and IT governs
+
+At a manufacturing company, business areas wanted to build their own internal systems with the help of AI. The risk is obvious: fast systems that nobody reviews, secures or can maintain. I created an Azure platform that made it safe to say yes.
+
+- **A standard path for every system:** a common template (static front end, serverless Python API, Azure SQL) with corporate sign-in through Microsoft Entra ID and security checks built in.
+- **Governance without slowing teams down:** delivery only through reviewed Pull Requests and automated pipelines, no direct access to production, data classification and access roles, and versioned database migrations checked before every write.
+- **Access without a bottleneck:** authorization by an access table managed by IT, so adding a user never depended on the data analyst.
+- **My role:** I designed and ran the platform, guided the teams and approved their Pull Requests. The business areas built their systems on it. I built one end to end myself, a sales dashboard that replaced a licensed BI tool, with the business rules rebuilt, documented and corrected.
+
+The principle behind it: the teams build, the platform governs, and the cost stays low per system.
+
+---
+
 ## Experience
 
 ### Data & BI Analyst · Manufacturing company
