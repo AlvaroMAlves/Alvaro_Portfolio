@@ -27,11 +27,11 @@ Case
 - **Desempenho:** resultados em cache no Redis por um dia, já que o Ideb é divulgado a cada dois anos. A chave de cache inclui a cláusula de RLS de cada usuário.
 - **Ressalva honesta:** o "Ideb médio" é uma média simples entre municípios e redes de ensino, sem ponderar por matrículas. Serve para comparar, mas não substitui o número oficial do estado.
 
-![Visão nacional (admin)](../../Images/superset_dashboard_admin.png)
+![Visão nacional (admin)](../../Images/superset_admin_charts.png)
 
-O mesmo dashboard visto por um gestor regional. A regra de RLS o restringe aos estados do Sudeste, inclusive as opções dos filtros, sem nenhum filtro aplicado:
+O mesmo dashboard visto por um gestor regional. A regra de RLS o restringe aos estados do Sudeste, sem nenhum filtro aplicado, e a média passa de 4,77 para 4,93:
 
-![Visão do gestor regional](../../Images/superset_dashboard_regional.png)
+![Visão do gestor regional](../../Images/superset_regional_charts.png)
 
 **Como foi feito:** eu desenhei e construí à mão, no Superset, o dataset, as métricas, os gráficos, o dashboard, os filtros e as regras de acesso. A infraestrutura em Docker, o script de carga dos dados e o script de provisionamento que recria tudo na inicialização foram escritos com apoio de IA. Uma conta gratuita do GitHub basta para testar no Codespaces: ele sobe o ambiente com o dashboard e os usuários de teste prontos.
 

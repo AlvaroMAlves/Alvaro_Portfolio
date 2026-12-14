@@ -12,12 +12,12 @@ Fully remote from Brazil (UTC-3). English: TOEFL iBT 93.
 
 <div class="cards">
   <a class="card" href="analytics/">
-    <span class="card-media"><img src="Images/superset_dashboard_admin.png" alt="Ideb dashboard in Apache Superset"></span>
+    <span class="card-media"><img src="Images/card_mapa_ideb.png" alt="Map of Brazil colored by Ideb, by state"></span>
     <span class="card-title">Education quality by municipality</span>
     <span class="card-stack">Superset · PostgreSQL · Python</span>
   </a>
   <a class="card" href="#lakehouse">
-    <span class="card-media"><img src="Images/lakehouse_dashboard.png" alt="Governance dashboard of the lakehouse"></span>
+    <span class="card-media"><img src="Images/card_lakehouse.png" alt="Delinquency by product, from the lakehouse dashboard"></span>
     <span class="card-title">Governed lakehouse</span>
     <span class="card-stack">Databricks · Unity Catalog · PySpark</span>
   </a>
@@ -53,7 +53,7 @@ Featured BI case
 
 A dashboard on public Ideb data for 5,571 municipalities, with a semantic layer of certified metrics, one row-level security rule for all state managers, and Redis caching. I built the dataset, charts, filters and access rules by hand; the environment starts ready in GitHub Codespaces.
 
-![Ideb dashboard in Apache Superset](Images/superset_dashboard_admin.png)
+![Ideb dashboard in Apache Superset](Images/superset_admin_charts.png)
 
 ---
 

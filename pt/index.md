@@ -19,12 +19,12 @@ Cheguei a dados depois de dez anos lecionando Matemática e Física, e tenho MBA
 
 <div class="cards">
   <a class="card" href="analytics/">
-    <span class="card-media"><img src="../Images/superset_dashboard_admin.png" alt="Painel do Ideb no Apache Superset"></span>
+    <span class="card-media"><img src="../Images/card_mapa_ideb.png" alt="Mapa do Brasil colorido pelo Ideb de cada estado"></span>
     <span class="card-title">Qualidade da educação por município</span>
     <span class="card-stack">Superset · PostgreSQL · Python</span>
   </a>
   <a class="card" href="#lakehouse">
-    <span class="card-media"><img src="../Images/lakehouse_dashboard.png" alt="Painel de governança do lakehouse"></span>
+    <span class="card-media"><img src="../Images/card_lakehouse.png" alt="Inadimplência por produto, do painel do lakehouse"></span>
     <span class="card-title">Lakehouse governado</span>
     <span class="card-stack">Databricks · Unity Catalog · PySpark</span>
   </a>
@@ -60,7 +60,7 @@ Case de BI em destaque
 
 Um painel com dados públicos do Ideb de 5.571 municípios, com camada semântica de métricas certificadas, uma única regra de segurança por linha (RLS) para todos os gestores estaduais e cache em Redis. Dataset, gráficos, filtros e regras de acesso foram feitos por mim, à mão; o ambiente sobe pronto no GitHub Codespaces.
 
-![Painel do Ideb no Apache Superset](../Images/superset_dashboard_admin.png)
+![Painel do Ideb no Apache Superset](../Images/superset_admin_charts.png)
 
 ---
 

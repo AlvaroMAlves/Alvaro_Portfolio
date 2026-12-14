@@ -26,11 +26,11 @@ Case
 - **Performance:** results cached in Redis for one day, since Ideb is published every two years. The cache key includes each user's RLS clause.
 - **Honest caveat:** the "average Ideb" is a simple average across municipalities and school networks, not weighted by enrollment. It is good for comparison, but it does not replace the official state figure.
 
-![National view (admin)](../Images/superset_dashboard_admin.png)
+![National view (admin)](../Images/superset_admin_charts.png)
 
-The same dashboard seen by a regional manager. The RLS rule restricts it to the Southeast states, filter options included, with no filter applied:
+The same dashboard seen by a regional manager. The RLS rule restricts it to the Southeast states, with no filter applied, and the average goes from 4.77 to 4.93:
 
-![Regional manager view](../Images/superset_dashboard_regional.png)
+![Regional manager view](../Images/superset_regional_charts.png)
 
 **How it was built:** I designed and built the dataset, metrics, charts, dashboard, filters and access rules by hand in Superset. The Docker setup, the data loading script and the provisioning script that rebuilds everything on startup were written with AI assistance. A free GitHub account is enough to try it in Codespaces: it starts the environment with the dashboard and test users ready.
 
