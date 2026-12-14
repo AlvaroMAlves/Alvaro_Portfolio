@@ -17,7 +17,7 @@
     <header class="site-header" role="banner">
       <div class="wrap">
         <h1 class="site-name">{{ site.title }}</h1>
-        <p class="site-tagline">{{ site.description }}</p>
+        <p class="site-tagline">{% if page.lang == 'pt-BR' %}Profissional de dados · Business Intelligence, Engenharia e Governança de Dados{% else %}{{ site.description }}{% endif %}</p>
         <ul class="site-links">
           {% if page.lang == 'pt-BR' %}
           <li><a href="{{ '/pt/analytics/' | relative_url }}"><i class="fas fa-chart-bar"></i>Cases de dados</a></li>

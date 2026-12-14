@@ -44,6 +44,7 @@ Cheguei a dados depois de dez anos lecionando Matemática e Física, e tenho MBA
 - SQL Server
 - Apache NiFi
 - Power BI
+- Superset
 - Metabase
 - Git
 {: .tools}

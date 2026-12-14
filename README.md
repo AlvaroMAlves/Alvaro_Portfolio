@@ -37,6 +37,7 @@ Fully remote from Brazil (UTC-3). English: TOEFL iBT 93.
 - SQL Server
 - Apache NiFi
 - Power BI
+- Superset
 - Metabase
 - Git
 {: .tools}
