@@ -55,7 +55,7 @@ Cheguei a dados depois de dez anos lecionando Matemática e Física, e tenho MBA
 
 ## Experiência
 
-### Analista de Dados e BI · Indústria
+### Analista de Dados e BI · Mercur
 
 Fevereiro de 2026 – dezembro de 2026 · Remoto
 {: .meta}

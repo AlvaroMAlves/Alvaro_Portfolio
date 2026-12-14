@@ -48,7 +48,7 @@ Fully remote from Brazil (UTC-3). English: TOEFL iBT 93.
 
 ## Experience
 
-### Data & BI Analyst · Manufacturing company
+### Data & BI Analyst · Mercur
 
 February 2026 – December 2026 · Remote
 {: .meta}
