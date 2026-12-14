@@ -15,6 +15,7 @@ Case
 {: .eyebrow}
 
 ## Qualidade da educação por município (Apache Superset)
+{: #superset}
 
 [**Ver o repositório →**](https://github.com/AlvaroMAlves/superset-case) · [**Abrir no GitHub Codespaces →**](https://codespaces.new/AlvaroMAlves/superset-case)
 

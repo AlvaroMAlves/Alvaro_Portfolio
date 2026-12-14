@@ -18,22 +18,24 @@ Cheguei a dados depois de dez anos lecionando Matemática e Física, e tenho MBA
 [**Baixar meu currículo (PDF) →**](../assets/cv/Alvaro_Martins_Alves_Curriculo_PT.pdf){:target="_blank" rel="noopener"}
 
 <div class="cards">
-  <a class="card" href="analytics/">
+  <a class="card" href="analytics/#superset">
     <span class="card-media"><img src="../Images/card_mapa_ideb.png" alt="Mapa do Brasil colorido pelo Ideb de cada estado"></span>
     <span class="card-title">Qualidade da educação por município</span>
     <span class="card-stack">Superset · PostgreSQL · Python</span>
   </a>
-  <a class="card" href="#lakehouse">
+  <a class="card" href="analytics/#lakehouse">
     <span class="card-media"><img src="../Images/card_lakehouse.png" alt="Inadimplência por produto, do painel do lakehouse"></span>
     <span class="card-title">Lakehouse governado</span>
     <span class="card-stack">Databricks · Unity Catalog · PySpark</span>
   </a>
-  <a class="card" href="#platform">
+  <a class="card" href="analytics/#platform">
     <span class="card-media"><img src="../Images/card_plataforma.svg" alt="Sistemas das áreas sobre uma plataforma comum e governada"></span>
     <span class="card-title">Plataforma de sistemas internos</span>
     <span class="card-stack">Azure · FastAPI · Entra ID</span>
   </a>
 </div>
+
+[**Ver os três cases em detalhe →**](analytics/)
 
 - SQL
 - Python
@@ -48,57 +50,6 @@ Cheguei a dados depois de dez anos lecionando Matemática e Física, e tenho MBA
 - Metabase
 - Git
 {: .tools}
-
----
-
-Case de BI em destaque
-{: .eyebrow}
-
-## Qualidade da educação por município (Apache Superset)
-
-[**Ler o case →**](analytics/) · [**Repositório →**](https://github.com/AlvaroMAlves/superset-case)
-
-Um painel com dados públicos do Ideb de 5.571 municípios, com camada semântica de métricas certificadas, uma única regra de segurança por linha (RLS) para todos os gestores estaduais e cache em Redis. Dataset, gráficos, filtros e regras de acesso foram feitos por mim, à mão; o ambiente sobe pronto no GitHub Codespaces.
-
-![Painel do Ideb no Apache Superset](../Images/superset_admin_charts.png)
-
----
-
-Projeto em destaque
-{: .eyebrow}
-
-## Lakehouse governado no Databricks
-{: #lakehouse}
-
-[**Ver o repositório →**](https://github.com/AlvaroMAlves/lakehouse-governado)
-
-Um lakehouse em camadas (Bronze, Silver, Gold) para uma fintech brasileira fictícia, com governança desde o início, e não só no final.
-
-- **Ingestão e qualidade:** carga incremental com Auto Loader; registros ruins vão para uma tabela de quarentena com o motivo da rejeição, em vez de sumirem em silêncio.
-- **Privacidade desde o projeto (LGPD):** dados pessoais são classificados com tags e as máscaras são aplicadas *a partir das tags*, então uma coluna nova marcada já nasce protegida. A camada Gold não tem dado pessoal.
-- **Privilégio mínimo:** seis grupos, segurança por linha por produto e objetos pertencentes a grupos, não a pessoas.
-- **Prova, não confiança:** linhagem e auditoria vindas das tabelas de sistema do Unity Catalog alimentam um painel de governança: 100% das colunas documentadas, 100% dos dados pessoais mascarados, 0 colunas pessoais cruas na Gold.
-
-![Painel de governança](../Images/lakehouse_dashboard.png)
-
----
-
-Trabalho em destaque
-{: .eyebrow}
-
-## Uma plataforma de sistemas internos em que as áreas constroem e a TI governa
-{: #platform}
-
-Numa indústria, as áreas de negócio queriam construir seus próprios sistemas internos com apoio de IA. O risco é evidente: sistemas rápidos que ninguém revisa, protege ou consegue manter. Criei uma plataforma em Azure que permitiu dizer "sim" com segurança.
-
-![Como a plataforma funciona: as áreas constroem, cada mudança passa por revisão e verificações de segurança antes da produção, sobre uma base comum](../Images/diagrama_plataforma_pt.svg)
-
-- **Um caminho padrão para cada sistema:** template comum (front-end estático, API serverless em Python, Azure SQL), com login corporativo pelo Microsoft Entra ID e verificações de segurança embutidas.
-- **Governança sem travar as equipes:** entrega só por Pull Request revisado e pipelines automáticos, sem acesso direto à produção, classificação de dados, papéis de acesso e migrações de banco versionadas e conferidas antes de cada gravação.
-- **Acesso sem gargalo:** autorização por uma tabela de acessos mantida pela TI, de modo que incluir um usuário nunca dependia do analista de dados.
-- **Meu papel:** projetei e operei a plataforma, orientei as equipes e aprovei os Pull Requests. As áreas construíram seus sistemas nela. Eu mesmo construí um de ponta a ponta, um painel comercial que substituiu uma ferramenta de BI licenciada, com as regras de negócio reconstruídas, documentadas e corrigidas.
-
-O princípio por trás: as equipes constroem, e a plataforma governa.
 
 ---
 

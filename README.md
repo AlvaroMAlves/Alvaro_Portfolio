@@ -11,22 +11,24 @@ Fully remote from Brazil (UTC-3). English: TOEFL iBT 93.
 [**Download my CV (PDF) →**](assets/cv/Alvaro_Martins_Alves_CV_EN.pdf){:target="_blank" rel="noopener"}
 
 <div class="cards">
-  <a class="card" href="analytics/">
+  <a class="card" href="analytics/#superset">
     <span class="card-media"><img src="Images/card_mapa_ideb.png" alt="Map of Brazil colored by Ideb, by state"></span>
     <span class="card-title">Education quality by municipality</span>
     <span class="card-stack">Superset · PostgreSQL · Python</span>
   </a>
-  <a class="card" href="#lakehouse">
+  <a class="card" href="analytics/#lakehouse">
     <span class="card-media"><img src="Images/card_lakehouse.png" alt="Delinquency by product, from the lakehouse dashboard"></span>
     <span class="card-title">Governed lakehouse</span>
     <span class="card-stack">Databricks · Unity Catalog · PySpark</span>
   </a>
-  <a class="card" href="#platform">
+  <a class="card" href="analytics/#platform">
     <span class="card-media"><img src="Images/card_plataforma.svg" alt="Team systems running on a shared governed platform"></span>
     <span class="card-title">Internal systems platform</span>
     <span class="card-stack">Azure · FastAPI · Entra ID</span>
   </a>
 </div>
+
+[**See the three cases in detail →**](analytics/)
 
 - SQL
 - Python
@@ -41,57 +43,6 @@ Fully remote from Brazil (UTC-3). English: TOEFL iBT 93.
 - Metabase
 - Git
 {: .tools}
-
----
-
-Featured BI case
-{: .eyebrow}
-
-## Brazilian education quality by municipality (Apache Superset)
-
-[**Read the case →**](analytics/) · [**Repository →**](https://github.com/AlvaroMAlves/superset-case)
-
-A dashboard on public Ideb data for 5,571 municipalities, with a semantic layer of certified metrics, one row-level security rule for all state managers, and Redis caching. I built the dataset, charts, filters and access rules by hand; the environment starts ready in GitHub Codespaces.
-
-![Ideb dashboard in Apache Superset](Images/superset_admin_charts.png)
-
----
-
-Featured project
-{: .eyebrow}
-
-## Governed Lakehouse on Databricks
-{: #lakehouse}
-
-[**View the repository →**](https://github.com/AlvaroMAlves/lakehouse-governado)
-
-A Medallion lakehouse (Bronze, Silver, Gold) for a fictional Brazilian fintech, with governance built in from the start rather than added at the end.
-
-- **Ingestion and quality:** incremental loading with Auto Loader; bad records go to a quarantine table with the rejection reason instead of being silently dropped.
-- **Privacy by design (LGPD):** personal data is classified with tags, and masks are applied *from the tags*, so a newly tagged column is protected automatically. The Gold layer holds no personal data.
-- **Least privilege:** six groups, row-level security by product, and objects owned by groups, not people.
-- **Proof, not trust:** lineage and audit from Unity Catalog system tables feed a governance dashboard: 100% of columns documented, 100% of personal data masked, 0 raw personal columns in Gold.
-
-![Governance dashboard](Images/lakehouse_dashboard.png)
-
----
-
-Featured work
-{: .eyebrow}
-
-## An internal systems platform where business teams build and IT governs
-{: #platform}
-
-At a manufacturing company, business areas wanted to build their own internal systems with the help of AI. The risk is obvious: fast systems that nobody reviews, secures or can maintain. I created an Azure platform that made it safe to say yes.
-
-![How the platform works: business areas build, changes go through review and security checks before production, on a shared foundation](Images/diagrama_plataforma_en.svg)
-
-- **A standard path for every system:** a common template (static front end, serverless Python API, Azure SQL) with corporate sign-in through Microsoft Entra ID and security checks built in.
-- **Governance without slowing teams down:** delivery only through reviewed Pull Requests and automated pipelines, no direct access to production, data classification and access roles, and versioned database migrations checked before every write.
-- **Access without a bottleneck:** authorization by an access table managed by IT, so adding a user never depended on the data analyst.
-- **My role:** I designed and ran the platform, guided the teams and approved their Pull Requests. The business areas built their systems on it. I built one end to end myself, a sales dashboard that replaced a licensed BI tool, with the business rules rebuilt, documented and corrected.
-
-The principle behind it: the teams build, and the platform governs.
 
 ---
 

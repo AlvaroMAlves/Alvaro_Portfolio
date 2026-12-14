@@ -14,6 +14,7 @@ Case
 {: .eyebrow}
 
 ## Brazilian education quality by municipality (Apache Superset)
+{: #superset}
 
 [**View the repository →**](https://github.com/AlvaroMAlves/superset-case) · [**Open in GitHub Codespaces →**](https://codespaces.new/AlvaroMAlves/superset-case)
 
