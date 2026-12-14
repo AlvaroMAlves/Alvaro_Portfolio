@@ -45,35 +45,117 @@
       </div>
     </footer>
     <dialog class="zoom" aria-label="{% if page.lang == 'pt-BR' %}Imagem ampliada{% else %}Enlarged image{% endif %}">
-      <button type="button" class="zoom-close" aria-label="{% if page.lang == 'pt-BR' %}Fechar{% else %}Close{% endif %}">&times;</button>
-      <img alt="">
+      <div class="zoom-stage"><img alt="" draggable="false"></div>
+      <div class="zoom-tools">
+        <button type="button" data-zoom="out" aria-label="{% if page.lang == 'pt-BR' %}Diminuir{% else %}Zoom out{% endif %}">&minus;</button>
+        <button type="button" data-zoom="in" aria-label="{% if page.lang == 'pt-BR' %}Aumentar{% else %}Zoom in{% endif %}">+</button>
+        <button type="button" data-zoom="close" aria-label="{% if page.lang == 'pt-BR' %}Fechar{% else %}Close{% endif %}">&times;</button>
+      </div>
     </dialog>
     <script>
       (function () {
         var box = document.querySelector('dialog.zoom');
         if (!box || !box.showModal) return;
-        var big = box.querySelector('img');
+        var stage = box.querySelector('.zoom-stage'), big = stage.querySelector('img');
+        var nw = 1, nh = 1, s = 1, fit = 1, x = 0, y = 0;
+        var fingers = {}, moved = 0, lastTap = 0;
+
+        function axis(pos, size, room) {
+          return size <= room ? (room - size) / 2 : Math.min(0, Math.max(room - size, pos));
+        }
+        function draw() {
+          x = axis(x, nw * s, stage.clientWidth);
+          y = axis(y, nh * s, stage.clientHeight);
+          big.style.width = nw * s + 'px';
+          big.style.height = nh * s + 'px';
+          big.style.transform = 'translate(' + x + 'px,' + y + 'px)';
+        }
+        // Zoom keeping the point (px, py) of the screen in place
+        function zoomAt(factor, px, py) {
+          var next = Math.min(Math.max(s * factor, fit), Math.max(fit * 8, 3));
+          x = px - (px - x) * next / s;
+          y = py - (py - y) * next / s;
+          s = next;
+          draw();
+        }
+        function center(factor) { zoomAt(factor, stage.clientWidth / 2, stage.clientHeight / 2); }
+        function reset() {
+          fit = Math.min(stage.clientWidth / nw, stage.clientHeight / nh) * .98;
+          s = fit; x = y = 0;
+          draw();
+        }
+
         document.querySelectorAll('.main-content img').forEach(function (img) {
           if (img.closest('a')) return;
           img.classList.add('zoomable');
           img.tabIndex = 0;
           img.setAttribute('role', 'button');
           function open() {
-            var wide = window.innerWidth >= 900;
-            var natural = img.naturalWidth || 1000;
-            big.style.width = (wide ? Math.min(window.innerWidth * 0.92, Math.max(natural, 1300))
-                                    : Math.min(Math.max(natural, 950), 1400)) + 'px';
             big.src = img.currentSrc || img.src;
             big.alt = img.alt;
+            nw = img.naturalWidth || 1000;
+            nh = img.naturalHeight || 560;
+            fingers = {};
             box.showModal();
-            box.scrollTo(0, 0);
+            reset();
           }
           img.addEventListener('click', open);
           img.addEventListener('keydown', function (e) {
             if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
           });
         });
-        box.addEventListener('click', function () { box.close(); });
+
+        stage.addEventListener('pointerdown', function (e) {
+          if (!Object.keys(fingers).length) moved = 0;
+          fingers[e.pointerId] = { x: e.clientX, y: e.clientY };
+          stage.setPointerCapture(e.pointerId);
+        });
+        stage.addEventListener('pointermove', function (e) {
+          var f = fingers[e.pointerId];
+          if (!f) return;
+          var ids = Object.keys(fingers), dx = e.clientX - f.x, dy = e.clientY - f.y;
+          if (ids.length === 1) {
+            moved += Math.abs(dx) + Math.abs(dy);
+            x += dx; y += dy;
+            f.x = e.clientX; f.y = e.clientY;
+            draw();
+          } else {
+            var o = fingers[ids[0] == e.pointerId ? ids[1] : ids[0]];
+            var before = Math.hypot(f.x - o.x, f.y - o.y);
+            var after = Math.hypot(e.clientX - o.x, e.clientY - o.y);
+            moved += 100;
+            x += dx / 2; y += dy / 2;
+            f.x = e.clientX; f.y = e.clientY;
+            zoomAt(before ? after / before : 1, (f.x + o.x) / 2, (f.y + o.y) / 2);
+          }
+        });
+        function lift(e) { delete fingers[e.pointerId]; }
+        stage.addEventListener('pointerup', lift);
+        stage.addEventListener('pointercancel', lift);
+
+        // Tap outside the image closes; double tap on it zooms in and back
+        stage.addEventListener('click', function (e) {
+          if (moved > 8) return;
+          var outside = e.clientX < x || e.clientX > x + nw * s || e.clientY < y || e.clientY > y + nh * s;
+          if (outside) { box.close(); return; }
+          if (e.timeStamp - lastTap < 350) {
+            if (s > fit * 1.05) reset(); else zoomAt(3, e.clientX, e.clientY);
+            lastTap = 0;
+          } else {
+            lastTap = e.timeStamp;
+          }
+        });
+        stage.addEventListener('wheel', function (e) {
+          e.preventDefault();
+          zoomAt(e.deltaY < 0 ? 1.2 : 1 / 1.2, e.clientX, e.clientY);
+        }, { passive: false });
+        box.querySelector('.zoom-tools').addEventListener('click', function (e) {
+          var b = e.target.closest('button');
+          if (!b) return;
+          if (b.dataset.zoom === 'close') box.close();
+          else center(b.dataset.zoom === 'in' ? 1.5 : 1 / 1.5);
+        });
+        window.addEventListener('resize', function () { if (box.open) reset(); });
       })();
     </script>
   </body>
