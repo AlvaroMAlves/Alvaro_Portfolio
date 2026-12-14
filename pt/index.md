@@ -29,7 +29,7 @@ Cheguei a dados depois de dez anos lecionando Matemática e Física, e tenho MBA
     <span class="card-stack">Databricks · Unity Catalog · PySpark</span>
   </a>
   <a class="card" href="#platform">
-    <span class="card-media"><span class="card-text">as áreas constroem<br>a plataforma governa</span></span>
+    <span class="card-media"><img src="../Images/card_plataforma.svg" alt="Sistemas das áreas sobre uma plataforma comum e governada"></span>
     <span class="card-title">Plataforma de sistemas internos</span>
     <span class="card-stack">Azure · FastAPI · Entra ID</span>
   </a>

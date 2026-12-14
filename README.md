@@ -22,7 +22,7 @@ Fully remote from Brazil (UTC-3). English: TOEFL iBT 93.
     <span class="card-stack">Databricks · Unity Catalog · PySpark</span>
   </a>
   <a class="card" href="#platform">
-    <span class="card-media"><span class="card-text">teams build<br>platform governs</span></span>
+    <span class="card-media"><img src="Images/card_plataforma.svg" alt="Team systems running on a shared governed platform"></span>
     <span class="card-title">Internal systems platform</span>
     <span class="card-stack">Azure · FastAPI · Entra ID</span>
   </a>
