@@ -91,6 +91,8 @@ Trabalho em destaque
 
 Numa indústria, as áreas de negócio queriam construir seus próprios sistemas internos com apoio de IA. O risco é evidente: sistemas rápidos que ninguém revisa, protege ou consegue manter. Criei uma plataforma em Azure que permitiu dizer "sim" com segurança.
 
+![Como a plataforma funciona: as áreas constroem, cada mudança passa por revisão e verificações de segurança antes da produção, sobre uma base comum](../Images/diagrama_plataforma_pt.svg)
+
 - **Um caminho padrão para cada sistema:** template comum (front-end estático, API serverless em Python, Azure SQL), com login corporativo pelo Microsoft Entra ID e verificações de segurança embutidas.
 - **Governança sem travar as equipes:** entrega só por Pull Request revisado e pipelines automáticos, sem acesso direto à produção, classificação de dados, papéis de acesso e migrações de banco versionadas e conferidas antes de cada gravação.
 - **Acesso sem gargalo:** autorização por uma tabela de acessos mantida pela TI, de modo que incluir um usuário nunca dependia do analista de dados.

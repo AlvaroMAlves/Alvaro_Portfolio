@@ -84,6 +84,8 @@ Featured work
 
 At a manufacturing company, business areas wanted to build their own internal systems with the help of AI. The risk is obvious: fast systems that nobody reviews, secures or can maintain. I created an Azure platform that made it safe to say yes.
 
+![How the platform works: business areas build, changes go through review and security checks before production, on a shared foundation](Images/diagrama_plataforma_en.svg)
+
 - **A standard path for every system:** a common template (static front end, serverless Python API, Azure SQL) with corporate sign-in through Microsoft Entra ID and security checks built in.
 - **Governance without slowing teams down:** delivery only through reviewed Pull Requests and automated pipelines, no direct access to production, data classification and access roles, and versioned database migrations checked before every write.
 - **Access without a bottleneck:** authorization by an access table managed by IT, so adding a user never depended on the data analyst.
