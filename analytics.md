@@ -4,9 +4,9 @@ title: Data analytics cases
 permalink: /analytics/
 ---
 
-## Data analytics cases
+## Data cases
 
-Hands-on BI cases built on public data, each one answering a business question end to end: raw files, data model, metrics, dashboard and access rules. Every case has a repository with the full steps.
+Three pieces of work, from dashboard to platform. The first two use public or fictional data and have a repository with the full steps. The third is professional work, so there is no public code.
 
 ---
 
@@ -26,7 +26,7 @@ Case
 - **Performance:** results cached in Redis for one day, since Ideb is published every two years. The cache key includes each user's RLS clause.
 - **Honest caveat:** the "average Ideb" is a simple average across municipalities and school networks, not weighted by enrollment. It is good for comparison, but it does not replace the official state figure.
 
-![National view (admin)](../Images/superset_admin_charts.png)
+![Demo: the admin sees the whole country and filters the Northeast; the Southeast manager sees only their states on the same dashboard](../Images/demo_ideb_en.gif)
 
 The same dashboard seen by a regional manager. The RLS rule restricts it to the Southeast states, with no filter applied, and the average goes from 4.77 to 4.93:
 
@@ -36,6 +36,44 @@ The same dashboard seen by a regional manager. The RLS rule restricts it to the 
 
 **Tools:** Apache Superset · PostgreSQL · Redis · Python (pandas) · Docker · SQL
 {: .meta}
+
+---
+
+Case
+{: .eyebrow}
+
+## Governed Lakehouse on Databricks
+{: #lakehouse}
+
+[**View the repository →**](https://github.com/AlvaroMAlves/lakehouse-governado)
+
+A Medallion lakehouse (Bronze, Silver, Gold) for a fictional Brazilian fintech, with governance built in from the start rather than added at the end.
+
+- **Ingestion and quality:** incremental loading with Auto Loader; bad records go to a quarantine table with the rejection reason instead of being silently dropped.
+- **Privacy by design (LGPD):** personal data is classified with tags, and masks are applied *from the tags*, so a newly tagged column is protected automatically. The Gold layer holds no personal data.
+- **Least privilege:** six groups, row-level security by product, and objects owned by groups, not people.
+- **Proof, not trust:** lineage and audit from Unity Catalog system tables feed a governance dashboard: 100% of columns documented, 100% of personal data masked, 0 raw personal columns in Gold.
+
+![Governance dashboard](../Images/lakehouse_dashboard.png)
+
+---
+
+Professional work
+{: .eyebrow}
+
+## An internal systems platform where business teams build and IT governs
+{: #platform}
+
+At a manufacturing company, business areas wanted to build their own internal systems with the help of AI. The risk is obvious: fast systems that nobody reviews, secures or can maintain. I created an Azure platform that made it safe to say yes.
+
+![How the platform works: business areas build, changes go through review and security checks before production, on a shared foundation](../Images/diagrama_plataforma_en.svg)
+
+- **A standard path for every system:** a common template (static front end, serverless Python API, Azure SQL) with corporate sign-in through Microsoft Entra ID and security checks built in.
+- **Governance without slowing teams down:** delivery only through reviewed Pull Requests and automated pipelines, no direct access to production, data classification and access roles, and versioned database migrations checked before every write.
+- **Access without a bottleneck:** authorization by an access table managed by IT, so adding a user never depended on the data analyst.
+- **My role:** I designed and ran the platform, guided the teams and approved their Pull Requests. The business areas built their systems on it. I built one end to end myself, a sales dashboard that replaced a licensed BI tool, with the business rules rebuilt, documented and corrected.
+
+The principle behind it: the teams build, and the platform governs.
 
 ---
 

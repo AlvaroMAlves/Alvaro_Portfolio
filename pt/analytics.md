@@ -5,9 +5,9 @@ lang: pt-BR
 permalink: /pt/analytics/
 ---
 
-## Cases de análise de dados
+## Cases de dados
 
-Cases práticos de BI com dados públicos, cada um respondendo a uma pergunta de negócio de ponta a ponta: arquivos brutos, modelo de dados, métricas, dashboard e regras de acesso. Todo case tem um repositório com o passo a passo completo.
+Três trabalhos, do dashboard à plataforma. Os dois primeiros usam dados públicos ou fictícios e têm repositório com o passo a passo. O terceiro é trabalho profissional, por isso não tem código público.
 
 ---
 
@@ -27,7 +27,7 @@ Case
 - **Desempenho:** resultados em cache no Redis por um dia, já que o Ideb é divulgado a cada dois anos. A chave de cache inclui a cláusula de RLS de cada usuário.
 - **Ressalva honesta:** o "Ideb médio" é uma média simples entre municípios e redes de ensino, sem ponderar por matrículas. Serve para comparar, mas não substitui o número oficial do estado.
 
-![Visão nacional (admin)](../../Images/superset_admin_charts.png)
+![Demonstração: o admin vê o Brasil inteiro e filtra o Nordeste; o gestor do Sudeste, no mesmo painel, só vê os seus estados](../../Images/demo_ideb.gif)
 
 O mesmo dashboard visto por um gestor regional. A regra de RLS o restringe aos estados do Sudeste, sem nenhum filtro aplicado, e a média passa de 4,77 para 4,93:
 
@@ -37,6 +37,44 @@ O mesmo dashboard visto por um gestor regional. A regra de RLS o restringe aos e
 
 **Ferramentas:** Apache Superset · PostgreSQL · Redis · Python (pandas) · Docker · SQL
 {: .meta}
+
+---
+
+Case
+{: .eyebrow}
+
+## Lakehouse governado no Databricks
+{: #lakehouse}
+
+[**Ver o repositório →**](https://github.com/AlvaroMAlves/lakehouse-governado)
+
+Um lakehouse em camadas (Bronze, Silver, Gold) para uma fintech brasileira fictícia, com governança desde o início, e não só no final.
+
+- **Ingestão e qualidade:** carga incremental com Auto Loader; registros ruins vão para uma tabela de quarentena com o motivo da rejeição, em vez de sumirem em silêncio.
+- **Privacidade desde o projeto (LGPD):** dados pessoais são classificados com tags e as máscaras são aplicadas *a partir das tags*, então uma coluna nova marcada já nasce protegida. A camada Gold não tem dado pessoal.
+- **Privilégio mínimo:** seis grupos, segurança por linha por produto e objetos pertencentes a grupos, não a pessoas.
+- **Prova, não confiança:** linhagem e auditoria vindas das tabelas de sistema do Unity Catalog alimentam um painel de governança: 100% das colunas documentadas, 100% dos dados pessoais mascarados, 0 colunas pessoais cruas na Gold.
+
+![Painel de governança](../../Images/lakehouse_dashboard.png)
+
+---
+
+Trabalho profissional
+{: .eyebrow}
+
+## Uma plataforma de sistemas internos em que as áreas constroem e a TI governa
+{: #platform}
+
+Numa indústria, as áreas de negócio queriam construir seus próprios sistemas internos com apoio de IA. O risco é evidente: sistemas rápidos que ninguém revisa, protege ou consegue manter. Criei uma plataforma em Azure que permitiu dizer "sim" com segurança.
+
+![Como a plataforma funciona: as áreas constroem, cada mudança passa por revisão e verificações de segurança antes da produção, sobre uma base comum](../../Images/diagrama_plataforma_pt.svg)
+
+- **Um caminho padrão para cada sistema:** template comum (front-end estático, API serverless em Python, Azure SQL), com login corporativo pelo Microsoft Entra ID e verificações de segurança embutidas.
+- **Governança sem travar as equipes:** entrega só por Pull Request revisado e pipelines automáticos, sem acesso direto à produção, classificação de dados, papéis de acesso e migrações de banco versionadas e conferidas antes de cada gravação.
+- **Acesso sem gargalo:** autorização por uma tabela de acessos mantida pela TI, de modo que incluir um usuário nunca dependia do analista de dados.
+- **Meu papel:** projetei e operei a plataforma, orientei as equipes e aprovei os Pull Requests. As áreas construíram seus sistemas nela. Eu mesmo construí um de ponta a ponta, um painel comercial que substituiu uma ferramenta de BI licenciada, com as regras de negócio reconstruídas, documentadas e corrigidas.
+
+O princípio por trás: as equipes constroem, e a plataforma governa.
 
 ---
 
