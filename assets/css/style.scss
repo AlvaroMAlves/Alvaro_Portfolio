@@ -257,3 +257,47 @@ a {
   .site-header { padding-top: 3rem; }
   .site-name { font-size: 2.1rem; }
 }
+
+// Click an image to enlarge it
+.main-content img.zoomable { cursor: zoom-in; }
+
+html:has(dialog.zoom[open]) { overflow: hidden; }
+
+dialog.zoom {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: auto;
+  background: rgba(16, 24, 36, .92);
+  cursor: zoom-out;
+
+  &[open] { display: flex; }
+
+  img {
+    display: block;
+    flex: none;
+    max-width: none;
+    height: auto;
+    margin: auto;
+    background: #fff;
+  }
+
+  .zoom-close {
+    position: fixed;
+    top: .6rem;
+    right: .6rem;
+    width: 2.6rem;
+    height: 2.6rem;
+    border: 0;
+    border-radius: 50%;
+    background: #fff;
+    color: #1c2a3a;
+    font-size: 1.6rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+}

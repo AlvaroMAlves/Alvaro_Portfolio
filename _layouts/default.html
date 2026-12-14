@@ -44,5 +44,37 @@
         <p>Alvaro Martins Alves · <a href="https://www.linkedin.com/in/alvaromalves/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://github.com/AlvaroMAlves" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="mailto:alvaromartinsalves@gmail.com">Email</a></p>
       </div>
     </footer>
+    <dialog class="zoom" aria-label="{% if page.lang == 'pt-BR' %}Imagem ampliada{% else %}Enlarged image{% endif %}">
+      <button type="button" class="zoom-close" aria-label="{% if page.lang == 'pt-BR' %}Fechar{% else %}Close{% endif %}">&times;</button>
+      <img alt="">
+    </dialog>
+    <script>
+      (function () {
+        var box = document.querySelector('dialog.zoom');
+        if (!box || !box.showModal) return;
+        var big = box.querySelector('img');
+        document.querySelectorAll('.main-content img').forEach(function (img) {
+          if (img.closest('a')) return;
+          img.classList.add('zoomable');
+          img.tabIndex = 0;
+          img.setAttribute('role', 'button');
+          function open() {
+            var wide = window.innerWidth >= 900;
+            var natural = img.naturalWidth || 1000;
+            big.style.width = (wide ? Math.min(window.innerWidth * 0.92, Math.max(natural, 1300))
+                                    : Math.min(Math.max(natural, 950), 1400)) + 'px';
+            big.src = img.currentSrc || img.src;
+            big.alt = img.alt;
+            box.showModal();
+            box.scrollTo(0, 0);
+          }
+          img.addEventListener('click', open);
+          img.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+          });
+        });
+        box.addEventListener('click', function () { box.close(); });
+      })();
+    </script>
   </body>
 </html>
