@@ -10,9 +10,9 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /Images/capa_en.png
+      image: /Images/capa_foto.png
   - scope:
       path: "pt"
     values:
-      image: /Images/capa_pt.png
+      image: /Images/capa_foto.png
       description: "Profissional de dados · Business Intelligence, Engenharia e Governança de Dados"
