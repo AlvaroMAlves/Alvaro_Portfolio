@@ -4,3 +4,14 @@ plugins:
 
 title: Alvaro Martins Alves
 description: Data professional · Business Intelligence, Data Engineering & Data Governance
+
+# Capa do link (WhatsApp, LinkedIn): ingles no site, portugues em /pt/
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /Images/miniatura_linkedin_en.png
+  - scope:
+      path: "pt"
+    values:
+      image: /Images/miniatura_linkedin.png
