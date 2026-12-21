@@ -10,8 +10,9 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /Images/miniatura_linkedin_en.png
+      image: /Images/capa_en.png
   - scope:
       path: "pt"
     values:
-      image: /Images/miniatura_linkedin.png
+      image: /Images/capa_pt.png
+      description: "Profissional de dados · Business Intelligence, Engenharia e Governança de Dados"
